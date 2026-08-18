@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Future Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<img src="images/logo.png" class="logo">
+
+<h1>Future Mall</h1>
+
+<p>Welcome to Future Mall! Enjoy shopping and entertainment.</p>
+
+
+<!-- Navigation Button -->
+<button class="nav-button" onclick="showMenu()">☰</button>
+
+
+<!-- Navigation Menu -->
+<div class="menu" id="menu">
+
+    <button class="close-button" onclick="hideMenu()">X</button>
+
+    <a href="#">Home</a>
+
+    <a href="#stores">Stores</a>
+
+    <a href="#about">About</a>
+
+    <a href="#contact">Contact</a>
+
+    <hr>
+
+    <a href="#">Facebook</a>
+
+    <a href="#">Instagram</a>
+
+    <a href="#">WhatsApp</a>
+
+</div>
+
+
+<h2>Our Mall</h2>
+
+<img class="mall" src="images/mall.png">
+
+
+<h2 id="stores">Our Stores</h2>
+
+<ul>
+    <li>Clothes Store</li>
+    <li>Fast Food Store</li>
+    <li>Sports Store</li>
+    <li>Book Store</li>
+    <li>Electronics Store</li>
+</ul>
+
+
+<h3>Clothes Store</h3>
+
+<img class="store-img" src="images/fashon.png">
+
+<p>Fashion clothes for everyone.</p>
+
+<button>Visit Store</button>
+
+
+<h3>Fast Food Store</h3>
+
+<img class="store-img" src="images/food.png">
+
+<p>Delicious fast food.</p>
+
+<button>Visit Store</button>
+
+
+<h3>Sports Store</h3>
+
+<img class="store-img" src="images/sport.png">
+
+<p>Sports products and equipment.</p>
+
+<button>Visit Store</button>
+
+
+<h3>Book Store</h3>
+
+<img class="store-img" src="images/book.png">
+
+<p>Books for everyone.</p>
+
+<button>Visit Store</button>
+
+
+<h3>Electronics Store</h3>
+
+<img class="store-img" src="images/electronics.png">
+
+<p>Electronic devices.</p>
+
+<button>Visit Store</button>
+
+
+<h2 id="about">About</h2>
+
+<p>
+    Future Mall has many stores for shopping and entertainment.
+</p>
+
+
+<h2 id="contact">Contact Us</h2>
+
+<label>Username</label>
+<br>
+
+<input type="text">
+
+<br><br>
+
+<label>Email</label>
+<br>
+
+<input type="email">
+
+<br><br>
+
+<label>Phone</label>`
+<br>
+
+<input type="tel">
+
+<br><br>
+
+<button>Send</button>
+
+
+<script>
+
+function showMenu() {
+    document.getElementById("menu").style.display = "block";
+}
+
+function hideMenu() {
+    document.getElementById("menu").style.display = "none";
+}
+
+</script>
+
+</body>
+
+</html>
